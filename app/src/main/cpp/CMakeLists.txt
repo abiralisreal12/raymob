@@ -1,12 +1,12 @@
 # For more information about using CMake with Android Studio, read the
-# documentation: https://d.android.com/studio/projects/add-native-code.html
+# documentation: https://android.com
 
 # Set the minimum required version of CMake
 cmake_minimum_required(VERSION 3.22.1)
 
 # Set standards for C and C++
 set(CMAKE_C_STANDARD 99)
-set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
 
 # Set the project name based on the name given on the gradle.properties
 project("${APP_LIB_NAME}")
